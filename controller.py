@@ -9,7 +9,7 @@ import queue
 import threading
 from fastapi import FastAPI, WebSocket, WebSocketDisconnect, UploadFile, File, APIRouter
 from fastapi.responses import JSONResponse
-from setup import MODEL, TRANSFORM, ID_TO_CLASS, SOFTMAX, DEVICE
+# from setup import MODEL, TRANSFORM, ID_TO_CLASS, SOFTMAX, DEVICE
 from torchvision.transforms.functional import to_tensor
 from train import start_training
 

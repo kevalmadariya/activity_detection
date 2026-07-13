@@ -230,8 +230,11 @@ def start_training():
                 print(f"   >> Val Accuracy: {val_acc:.2f}% | Val Loss: {val_loss/len(val_loader):.4f}")
 
     # 7. Save Model
-    torch.save(model.state_dict(), "custom_x3d_hybrid.pth")
+    torch.save(model.state_dict(), "custom_x3d_model_2.pth")
     print("\nTraining Complete! Model saved as 'custom_x3d_hybrid.pth'")
 
-if __name__ == '__main__':
-    main()
+# if __name__ == '__main__':
+#     main()
+
+if __name__ == "__main__":
+    start_training()
